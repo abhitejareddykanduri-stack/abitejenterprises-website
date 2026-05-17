@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>ABITEJ ENTERPRISES – Premium Landscaping | TG &amp; AP</title>
+<meta name="description" content="ABITEJ ENTERPRISES – 22+ years of premium landscaping in Telangana &amp; Andhra Pradesh. Founded by KML Reddy."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blk:#020802;--dk1:#04100a;--dk2:#071a0f;--dk3:#0a2414;
+  --forest:#0d3018;--mid:#134d28;--grn:#1a6b35;--lgrn:#2d9e52;--xlgrn:#4dcc78;
+  --gold:#d4a843;--goldb:#f0c96a;--goldd:#8a6820;
+  --wht:#fff;--mt:rgba(255,255,255,.52);
+  --bd:rgba(77,204,120,.13);--bdh:rgba(77,204,120,.32);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',sans-serif;background:var(--blk);color:var(--wht);overflow-x:hidden}
+::-webkit-scrollbar{width:3px}::-webkit-scrollbar-thumb{background:var(--mid)}
+
+/* ─── NATURE CANVAS ─── */
+#nc{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.vine-path{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1000;stroke-dashoffset:1000;animation:vg 5s ease forwards}
+@keyframes vg{0%{stroke-dashoffset:1000;opacity:0}20%{opacity:.6}100%{stroke-dashoffset:0;opacity:.45}}
+.leaf{opacity:0;transform-origin:center;animation:lf 1.2s ease forwards}
+@keyframes lf{0%{opacity:0;transform:scale(0) rotate(-20deg)}100%{opacity:.5;transform:scale(1) rotate(0deg)}}
+.tree-g{opacity:.15;animation:sw 9s ease-in-out infinite;transform-origin:bottom center}
+@keyframes sw{0%,100%{transform:rotate(0)}30%{transform:rotate(1deg)}70%{transform:rotate(-0.8deg)}}
+.ff{position:absolute;width:3px;height:3px;background:#4dcc78;border-radius:50%;opacity:0;animation:fly 7s ease-in-out infinite}
+@keyframes fly{0%{opacity:0;transform:translate(0,0)}25%{opacity:.9}60%{opacity:.3;transform:translate(25px,-45px)}100%{opacity:0;transform:translate(-15px,-80px)}}
+
+/* ─── NAV ─── */
+nav{position:fixed;top:0;left:0;right:0;z-index:900;display:flex;align-items:center;justify-content:space-between;padding:1.5rem 6vw;transition:.4s}
+nav.on{background:rgba(4,16,10,.93);backdrop-filter:blur(20px);border-bottom:1px solid var(--bd);padding:1rem 6vw}
+.logo{text-decoration:none}
+.ln{font-family:'Playfair Display',serif;font-weight:900;font-size:1.3rem;letter-spacing:.1em;color:var(--gold);text-transform:uppercase;display:block}
+.ls{font-size:.58rem;letter-spacing:.22em;color:var(--mt);text-transform:uppercase}
+.nl{display:flex;align-items:center;gap:2rem;list-style:none}
+.nl a{font-size:.76rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.72);text-decoration:none;transition:color .2s;position:relative}
+.nl a::after{content:'';position:absolute;bottom:-3px;left:0;right:0;height:1px;background:var(--xlgrn);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.nl a:hover{color:var(--xlgrn)}.nl a:hover::after{transform:scaleX(1)}
+.nc{color:var(--blk)!important;background:linear-gradient(135deg,var(--lgrn),var(--grn));padding:.58rem 1.4rem;border-radius:2px;font-weight:700!important}
+.nc::after{display:none!important}.nc:hover{opacity:.85!important}
+.hbg{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px}
+.hbg span{display:block;width:22px;height:1.5px;background:var(--xlgrn)}
+.mob{display:none;position:fixed;inset:0;background:rgba(2,8,2,.97);z-index:800;flex-direction:column;align-items:center;justify-content:center;gap:2.2rem}
+.mob.open{display:flex}
+.mob a{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:var(--wht);text-decoration:none;transition:color .2s}
+.mob a:hover{color:var(--xlgrn)}
+.mcl{position:absolute;top:1.5rem;right:5vw;background:none;border:none;color:var(--mt);font-size:1.5rem;cursor:pointer}
+
+/* ─── HERO ─── */
+#hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:0 6vw}
+.hbg2{position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse 80% 60% at 50% 100%,rgba(13,48,24,.95) 0%,transparent 70%),radial-gradient(ellipse 50% 80% at 80% 60%,rgba(19,77,40,.2) 0%,transparent 60%),linear-gradient(180deg,#020802 0%,#04100a 30%,#071a0f 60%,#0a2414 100%)}
+.hfog{position:absolute;bottom:0;left:0;right:0;height:200px;z-index:2;background:linear-gradient(to top,rgba(13,48,24,.6) 0%,transparent 100%)}
+.hmoon{position:absolute;top:90px;right:10vw;z-index:2;width:110px;height:110px;background:radial-gradient(circle,rgba(212,168,67,.14) 0%,rgba(212,168,67,.04) 40%,transparent 70%);border-radius:50%;animation:mg 5s ease-in-out infinite}
+@keyframes mg{0%,100%{opacity:.6}50%{opacity:1}}
+.hcon{position:relative;z-index:10;max-width:700px;padding-top:5rem}
+.hbdg{display:inline-flex;align-items:center;gap:.6rem;border:1px solid var(--bdh);background:rgba(77,204,120,.07);padding:.42rem 1rem;font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--xlgrn);margin-bottom:1.8rem;animation:fu .8s .1s both}
+.bdot{width:5px;height:5px;background:var(--xlgrn);border-radius:50%;animation:bk 2s infinite}
+@keyframes bk{0%,100%{opacity:1}50%{opacity:.2}}
+.hh1{font-family:'Playfair Display',serif;font-size:clamp(3rem,7vw,5.8rem);font-weight:900;line-height:1.02;margin-bottom:1.6rem;animation:fu .8s .25s both;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.hh1 em{font-style:italic;color:var(--gold)}
+.hh1 .l2{display:block;padding-left:2rem}
+.hdesc{font-size:1rem;font-weight:400;line-height:1.95;color:rgba(255,255,255,.7);max-width:500px;margin-bottom:2.6rem;animation:fu .8s .4s both}
+.hbtns{display:flex;gap:1rem;flex-wrap:wrap;animation:fu .8s .55s both}
+.bgold{background:linear-gradient(135deg,var(--lgrn),var(--grn));color:var(--wht);font-family:'Nunito',sans-serif;font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.95rem 2.2rem;border:none;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s;display:inline-flex;align-items:center;gap:.5rem;border-radius:2px;box-shadow:0 4px 20px rgba(29,107,53,.4)}
+.bgold:hover{transform:translateY(-2px);box-shadow:0 10px 35px rgba(29,107,53,.5)}
+.boutl{background:transparent;color:var(--wht);font-family:'Nunito',sans-serif;font-size:.8rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:.95rem 2.2rem;border:1px solid rgba(77,204,120,.35);border-radius:2px;text-decoration:none;cursor:pointer;transition:border-color .2s,background .2s,color .2s;display:inline-flex;align-items:center;gap:.5rem}
+.boutl:hover{border-color:var(--xlgrn);background:rgba(77,204,120,.08);color:var(--xlgrn)}
+.hsts{position:absolute;bottom:3rem;right:6vw;display:flex;z-index:10;animation:fu .8s .7s both}
+.hs{padding:1.2rem 1.7rem;border:1px solid var(--bd);background:rgba(7,26,15,.75);backdrop-filter:blur(12px);text-align:center}
+.hs:not(:last-child){border-right:none}
+.hsn{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:var(--xlgrn);display:block;line-height:1}
+.hsl{font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mt);display:block;margin-top:.25rem}
+@keyframes fu{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+
+/* ─── MARQUEE ─── */
+.mq{border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);background:var(--dk2);overflow:hidden;padding:.85rem 0;position:relative;z-index:10}
+.mqt{display:flex;animation:mqs 32s linear infinite;white-space:nowrap}
+.mqi{display:inline-flex;align-items:center;gap:1.2rem;padding:0 2.2rem;font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.42)}
+.mqi .d{width:5px;height:5px;background:var(--lgrn);border-radius:50%}
+@keyframes mqs{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ─── COMMONS ─── */
+.stag{font-size:.66rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--xlgrn);margin-bottom:1rem;display:flex;align-items:center;gap:.8rem}
+.stag::before{content:'';display:block;width:26px;height:1px;background:var(--xlgrn)}
+h2{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,3.6vw,2.9rem);font-weight:900;line-height:1.12;margin-bottom:1.5rem}
+
+/* ─── ABOUT ─── */
+#about{padding:7rem 6vw;position:relative;background:var(--dk1)}
+#about::before{content:'';position:absolute;inset:0;z-index:0;background:radial-gradient(ellipse 60% 50% at 90% 50%,rgba(13,48,24,.5) 0%,transparent 60%),radial-gradient(ellipse 40% 40% at 5% 80%,rgba(19,77,40,.3) 0%,transparent 50%);pointer-events:none}
+.abg{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;position:relative;z-index:1}
+.abt p{font-size:.95rem;font-weight:400;line-height:1.95;color:rgba(255,255,255,.68);margin-bottom:1.1rem}
+.apls{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin-top:2.2rem;background:var(--bd)}
+.apl{padding:1.3rem 1.5rem;background:var(--dk2);border:1px solid var(--bd);transition:background .3s,border-color .3s}
+.apl:hover{background:var(--dk3);border-color:var(--bdh)}
+.apl-i{font-size:1.3rem;margin-bottom:.5rem;display:block}
+.apl h4{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;color:var(--xlgrn);margin-bottom:.25rem}
+.apl p{font-size:.76rem;color:var(--mt);line-height:1.6;margin:0!important}
+.avm{background:linear-gradient(160deg,var(--forest),var(--dk2));border:1px solid var(--bdh);padding:2.8rem;position:relative;overflow:hidden}
+.avm::before{content:'';position:absolute;top:-60px;right:-60px;width:220px;height:220px;background:radial-gradient(circle,rgba(29,107,53,.4) 0%,transparent 70%);border-radius:50%}
+.avyr{font-family:'Playfair Display',serif;font-size:6rem;font-weight:900;color:rgba(77,204,120,.08);line-height:1;position:absolute;top:.8rem;right:1.2rem;pointer-events:none}
+.avc{position:relative;z-index:1}
+.avc h3{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:var(--gold);margin-bottom:.7rem}
+.avc p{font-size:.88rem;color:var(--mt);line-height:1.8;margin-bottom:1.8rem}
+.avmts{display:flex}
+.avmt{flex:1;padding:1.1rem .8rem;border:1px solid var(--bd);text-align:center}
+.avmt:not(:last-child){border-right:none}
+.avmn{font-family:'Playfair Display',serif;font-size:1.9rem;font-weight:700;color:var(--xlgrn);display:block}
+.avml{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mt)}
+.aac{position:absolute;bottom:-1.8rem;left:-1.8rem;background:linear-gradient(135deg,var(--lgrn),var(--grn));color:var(--wht);padding:1.3rem 1.6rem;max-width:190px}
+.aacn{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;display:block;line-height:1}
+.aacl{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-top:.25rem;display:block}
+
+/* ─── SERVICES ─── */
+#services{padding:7rem 6vw;background:var(--dk2);position:relative;overflow:hidden}
+#services::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 50% 0%,rgba(13,48,24,.5) 0%,transparent 55%);pointer-events:none}
+.svch{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:3.5rem;flex-wrap:wrap;gap:1.2rem;position:relative;z-index:1}
+.svch p{max-width:340px;font-size:.92rem;font-weight:400;line-height:1.8;color:var(--mt)}
+.svcg{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--bd);position:relative;z-index:1}
+.svc{background:var(--dk1);padding:2.6rem 2.2rem;position:relative;overflow:hidden;transition:background .3s}
+.svc::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--grn),var(--lgrn));transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.svc:hover{background:var(--dk3)}.svc:hover::before{transform:scaleX(1)}
+.sn{font-family:'Playfair Display',serif;font-size:3rem;font-weight:900;color:rgba(77,204,120,.06);position:absolute;top:1rem;right:1.5rem;line-height:1;transition:color .3s}
+.svc:hover .sn{color:rgba(77,204,120,.12)}
+.si{width:50px;height:50px;border:1px solid var(--bdh);display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:1.6rem;background:rgba(77,204,120,.05);transition:.3s;border-radius:2px}
+.svc:hover .si{background:rgba(77,204,120,.12);border-color:var(--xlgrn)}
+.svc h3{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;margin-bottom:.8rem}
+.svc p{font-size:.86rem;font-weight:400;line-height:1.85;color:var(--mt);margin-bottom:1.4rem}
+.sfl{list-style:none;display:flex;flex-direction:column;gap:.4rem}
+.sfl li{font-size:.76rem;color:rgba(255,255,255,.45);display:flex;align-items:center;gap:.5rem}
+.sfl li::before{content:'';width:10px;height:1px;background:var(--lgrn);flex-shrink:0}
+
+/* ─── GALLERY ─── */
+#gallery{padding:7rem 6vw;position:relative;background:var(--dk3)}
+#gallery::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 50% 50%,rgba(10,36,20,.4) 0%,transparent 70%);pointer-events:none}
+.glh{text-align:center;margin-bottom:3.5rem;position:relative;z-index:1}
+.glh .stag{justify-content:center}
+.glh p{font-size:.92rem;color:var(--mt);font-weight:400;max-width:460px;margin:0 auto;line-height:1.8}
+.glg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;position:relative;z-index:1}
+.gli{position:relative;overflow:hidden;background:var(--forest);cursor:pointer;border:1px solid var(--bd)}
+.gli:nth-child(1){grid-column:span 2;grid-row:span 2;aspect-ratio:1}
+.gli:nth-child(2),.gli:nth-child(3){aspect-ratio:1}
+.gli:nth-child(4){grid-column:span 2;aspect-ratio:2/1}
+.gli:nth-child(5),.gli:nth-child(6){aspect-ratio:1}
+.gph{width:100%;height:100%;min-height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7rem;background:linear-gradient(145deg,var(--forest),var(--dk2));transition:transform .5s}
+.gli:hover .gph{transform:scale(1.05)}
+.gpi{font-size:2.2rem;opacity:.5}.gpl{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mt)}
+.glov{position:absolute;inset:0;background:linear-gradient(to top,rgba(2,8,2,.88),transparent 55%);opacity:0;transition:opacity .3s;display:flex;align-items:flex-end;padding:1.2rem}
+.gli:hover .glov{opacity:1}
+.glov span{font-size:.78rem;font-weight:700;letter-spacing:.1em;color:var(--xlgrn)}
+.glnt{text-align:center;margin-top:1.8rem;font-size:.78rem;color:rgba(255,255,255,.25);font-style:italic;position:relative;z-index:1}
+
+/* ─── TEAM ─── */
+#team{padding:7rem 6vw;background:var(--dk1);position:relative}
+#team::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 50% 60% at 50% 100%,rgba(13,48,24,.5) 0%,transparent 60%);pointer-events:none}
+.tmh{text-align:center;margin-bottom:4rem;position:relative;z-index:1}
+.tmh .stag{justify-content:center}
+.tmh p{color:var(--mt);font-weight:400;font-size:.92rem;max-width:500px;margin:0 auto;line-height:1.8}
+.tmg{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;position:relative;z-index:1}
+.tmc{border:1px solid var(--bd);background:var(--dk2);overflow:hidden;transition:border-color .3s,transform .3s}
+.tmc:hover{border-color:var(--bdh);transform:translateY(-5px);box-shadow:0 20px 40px rgba(0,0,0,.3)}
+.tmc.founder{border-color:rgba(212,168,67,.35)}
+.tmp{height:240px;display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,var(--forest),var(--dk2));font-size:3.5rem;position:relative;overflow:hidden}
+.tmc.founder .tmp{background:linear-gradient(160deg,var(--mid),var(--forest))}
+.tmp::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,transparent 50%,var(--dk2) 100%)}
+.fbdg{position:absolute;top:1rem;left:1rem;z-index:2;background:var(--gold);color:var(--blk);font-size:.6rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:.3rem .7rem}
+.tmi{padding:1.6rem}
+.tmi h3{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;margin-bottom:.25rem}
+.trl{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--xlgrn);margin-bottom:.8rem;display:block}
+.tmi p{font-size:.82rem;font-weight:400;line-height:1.8;color:var(--mt)}
+.fq{margin-top:1rem;padding:.8rem 1rem;border-left:2px solid var(--lgrn);background:rgba(77,204,120,.05);font-style:italic;font-size:.8rem;color:rgba(255,255,255,.58);line-height:1.7}
+
+/* ─── PROCESS ─── */
+#process{padding:7rem 6vw;background:var(--dk2);position:relative}
+#process::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 0% 50%,rgba(13,48,24,.35) 0%,transparent 55%);pointer-events:none}
+.prg{display:grid;grid-template-columns:1fr 1.3fr;gap:7vw;align-items:start;position:relative;z-index:1}
+.prl>p{color:var(--mt);font-weight:400;font-size:.94rem;line-height:1.9;margin-bottom:2.2rem}
+.prs{display:flex;flex-direction:column;border:1px solid var(--bd)}
+.prs-i{display:flex;gap:1.4rem;align-items:flex-start;padding:1.5rem 1.7rem;border-bottom:1px solid var(--bd);transition:background .25s}
+.prs-i:last-child{border-bottom:none}
+.prs-i:hover{background:rgba(77,204,120,.04)}
+.psn{font-family:'Playfair Display',serif;font-size:1.7rem;font-weight:700;color:var(--lgrn);line-height:1;flex-shrink:0;min-width:28px;opacity:.45;transition:opacity .25s}
+.prs-i:hover .psn{opacity:1}
+.psc h4{font-size:.94rem;font-weight:600;margin-bottom:.25rem}
+.psc p{font-size:.8rem;color:var(--mt);line-height:1.7}
+.wyc{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--bd)}
+.wyi{background:var(--dk1);padding:2rem 1.8rem;transition:background .3s}
+.wyi:hover{background:var(--dk3)}
+.wyi-i{font-size:1.7rem;margin-bottom:.9rem;display:block}
+.wyi h4{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:var(--xlgrn);margin-bottom:.5rem}
+.wyi p{font-size:.8rem;color:var(--mt);line-height:1.75}
+
+/* ─── TESTIMONIALS ─── */
+#testi{padding:7rem 6vw;background:var(--dk3);position:relative}
+.tsh{text-align:center;margin-bottom:3.5rem;position:relative;z-index:1}
+.tsh .stag{justify-content:center}
+.tsg{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;position:relative;z-index:1}
+.tsc{border:1px solid var(--bd);background:var(--dk2);padding:2.3rem;position:relative;transition:border-color .3s,transform .3s}
+.tsc:hover{border-color:var(--bdh);transform:translateY(-3px)}
+.tqt{font-family:'Playfair Display',serif;font-size:3.2rem;color:var(--lgrn);opacity:.4;line-height:.8;margin-bottom:.9rem;display:block}
+.tsc p{font-size:.88rem;font-weight:400;line-height:1.9;color:rgba(255,255,255,.65);font-style:italic;margin-bottom:1.8rem}
+.tau{display:flex;align-items:center;gap:.9rem}
+.tav{width:40px;height:40px;border-radius:50%;background:var(--forest);border:1px solid var(--bdh);display:flex;align-items:center;justify-content:center;font-size:1rem}
+.tnm{font-size:.83rem;font-weight:600;color:var(--wht);display:block}
+.tlc{font-size:.7rem;color:var(--mt);display:block}
+.tstr{position:absolute;top:1.8rem;right:1.8rem;color:var(--gold);font-size:.72rem;letter-spacing:2px}
+
+/* ─── CONTACT ─── */
+#contact{padding:7rem 6vw;background:var(--dk1);position:relative}
+#contact::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 100% 50%,rgba(13,48,24,.35) 0%,transparent 55%);pointer-events:none}
+.cog{display:grid;grid-template-columns:1fr 1.2fr;gap:5vw;align-items:start;position:relative;z-index:1}
+.col>p{font-size:.94rem;font-weight:400;color:var(--mt);line-height:1.9;margin-bottom:2.6rem}
+.cods{display:flex;flex-direction:column;gap:1.1rem}
+.codi{display:flex;align-items:flex-start;gap:1.1rem;padding:1.3rem 1.5rem;border:1px solid var(--bd);background:var(--dk2);transition:border-color .25s}
+.codi:hover{border-color:var(--bdh)}
+.coic{width:38px;height:38px;border:1px solid var(--bdh);display:flex;align-items:center;justify-content:center;font-size:.95rem;flex-shrink:0;background:rgba(77,204,120,.06)}
+.colb{font-size:.63rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--xlgrn);display:block;margin-bottom:.15rem}
+.colv{font-size:.9rem;color:var(--wht)}.colv a{color:inherit;text-decoration:none}
+.cof{background:var(--dk2);border:1px solid var(--bdh);padding:2.8rem}
+.cof h3{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;margin-bottom:1.8rem;color:var(--xlgrn)}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.fg{display:flex;flex-direction:column;gap:.45rem;margin-bottom:1.1rem}
+.fg label{font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mt)}
+.fg input,.fg select,.fg textarea{background:var(--dk3);border:1px solid var(--bd);color:var(--wht);font-family:'Nunito',sans-serif;font-size:.9rem;font-weight:400;padding:.82rem 1rem;outline:none;transition:border-color .2s;border-radius:2px;-webkit-appearance:none}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--xlgrn)}
+.fg select option{background:var(--dk3)}
+.fg textarea{resize:vertical;min-height:105px}
+.fsb{width:100%;background:linear-gradient(135deg,var(--lgrn),var(--grn));color:var(--wht);font-family:'Nunito',sans-serif;font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:1.05rem;border:none;cursor:pointer;transition:opacity .2s,transform .2s;margin-top:.4rem;border-radius:2px}
+.fsb:hover{opacity:.88;transform:translateY(-2px)}
+.fn{font-size:.7rem;color:var(--mt);text-align:center;margin-top:.9rem}
+
+/* ─── WA BUTTON ─── */
+.waf{position:fixed;bottom:5.2rem;right:1.8rem;z-index:800;width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#25d366,#128c7e);display:flex;align-items:center;justify-content:center;font-size:1.5rem;text-decoration:none;box-shadow:0 4px 20px rgba(37,211,102,.4);animation:wap 3s ease-in-out infinite}
+.waf:hover{transform:scale(1.1)}
+@keyframes wap{0%,100%{box-shadow:0 4px 20px rgba(37,211,102,.4)}50%{box-shadow:0 4px 30px rgba(37,211,102,.7),0 0 0 8px rgba(37,211,102,.1)}}
+
+/* ─── FOOTER ─── */
+footer{background:var(--blk);border-top:1px solid var(--bd);padding:4rem 6vw 2rem;position:relative;z-index:10}
+footer::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--bdh),transparent)}
+.ft{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:4vw;padding-bottom:2.8rem;border-bottom:1px solid var(--bd);margin-bottom:1.8rem}
+.fb p{font-size:.82rem;font-weight:400;color:var(--mt);line-height:1.8;margin:1.1rem 0 1.4rem}
+.sl{display:flex;gap:.55rem}
+.slk{width:34px;height:34px;border:1px solid var(--bd);display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:.85rem;color:var(--mt);transition:border-color .2s,color .2s,background .2s;border-radius:2px}
+.slk:hover{border-color:var(--xlgrn);color:var(--xlgrn);background:rgba(77,204,120,.07)}
+.fc h4{font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--xlgrn);margin-bottom:1.3rem}
+.fc ul{list-style:none;display:flex;flex-direction:column;gap:.65rem}
+.fc ul li a{font-size:.83rem;font-weight:400;color:var(--mt);text-decoration:none;transition:color .2s;display:flex;align-items:center;gap:.5rem}
+.fc ul li a::before{content:'';width:8px;height:1px;background:var(--mid);flex-shrink:0;transition:.2s}
+.fc ul li a:hover{color:var(--wht)}.fc ul li a:hover::before{width:13px;background:var(--lgrn)}
+.fb2{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.fb2 p{font-size:.74rem;color:rgba(255,255,255,.28)}
+.fb2 p span{color:var(--lgrn)}
+.ftagline{font-family:'Playfair Display',serif;font-size:.9rem;font-style:italic;color:rgba(255,255,255,.2)}
+
+/* ─── BTT ─── */
+#btt{position:fixed;bottom:2rem;right:2rem;z-index:800;width:42px;height:42px;background:linear-gradient(135deg,var(--lgrn),var(--grn));color:var(--wht);border:none;cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;border-radius:50%}
+#btt.on{opacity:1;pointer-events:auto}
+#btt:hover{transform:translateY(-3px)}
+
+/* ─── REVEAL ─── */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .65s ease,transform .65s ease}
+.rv.vis{opacity:1;transform:translateY(0)}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:1024px){.svcg{grid-template-columns:repeat(2,1fr)}.ft{grid-template-columns:1fr 1fr;gap:2rem}}
+@media(max-width:768px){
+  .nl{display:none}.hbg{display:flex}
+  .hh1 .l2{padding-left:0}
+  .abg,.cog,.prg{grid-template-columns:1fr}
+  .aac{position:static;margin-top:1.5rem;max-width:100%}
+  .svcg,.tmg,.tsg{grid-template-columns:1fr}
+  .hsts{position:static;margin-top:2.5rem}
+  .glg{grid-template-columns:repeat(2,1fr)}
+  .gli:nth-child(1){grid-column:span 2;grid-row:span 1}
+  .gli:nth-child(4){grid-column:span 2}
+  .fr,.apls,.wyc{grid-template-columns:1fr}
+  .cof{padding:2rem 1.5rem}
+  .ft{grid-template-columns:1fr}
+  .fb2{flex-direction:column;align-items:flex-start}
+  .hmoon{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- NATURE CANVAS -->
+<div id="nc">
+<svg width="100%" height="100%" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+  <!-- LEFT LARGE TREE -->
+  <g class="tree-g" style="animation-delay:0s">
+    <path d="M50,900 L50,380 Q44,330 28,298 Q16,275 2,252 Q22,260 40,278 Q32,232 18,208 Q38,220 52,242 Q46,195 30,168 Q52,184 65,208 Q60,158 46,130 Q70,148 78,175 Q76,122 62,94 Q88,114 96,145 Q100,92 86,64 Q114,86 116,122 Q124,68 110,38 Q142,64 138,105 Q148,55 136,24 Q170,55 164,98 Q175,46 166,14 Q200,48 192,95 Q202,46 198,16 Q232,52 220,100 L220,900 Z" fill="#071a0f" opacity=".65"/>
+    <!-- creeper vines on tree -->
+    <path class="vine-path" d="M75,450 Q118,428 105,472 Q148,452 132,498 Q175,475 158,525 Q200,500 182,552" stroke="#134d28" stroke-width="2.2" style="animation-delay:.4s"/>
+    <ellipse class="leaf" cx="105" cy="472" rx="14" ry="8" fill="#0d3018" transform="rotate(-22,105,472)" style="animation-delay:2s"/>
+    <ellipse class="leaf" cx="132" cy="498" rx="16" ry="9" fill="#134d28" transform="rotate(16,132,498)" style="animation-delay:2.5s"/>
+    <ellipse class="leaf" cx="158" cy="525" rx="12" ry="7" fill="#0d3018" transform="rotate(-12,158,525)" style="animation-delay:3s"/>
+    <path class="vine-path" d="M60,550 Q95,535 85,572 Q122,554 110,595 Q148,575 135,620" stroke="#1a6b35" stroke-width="1.8" style="animation-delay:.9s"/>
+    <ellipse class="leaf" cx="85" cy="572" rx="13" ry="7" fill="#1a6b35" transform="rotate(20,85,572)" style="animation-delay:3.2s"/>
+    <ellipse class="leaf" cx="110" cy="595" rx="15" ry="8" fill="#0d3018" transform="rotate(-18,110,595)" style="animation-delay:3.6s"/>
+  </g>
+
+  <!-- RIGHT LARGE TREE -->
+  <g class="tree-g" style="animation-delay:1.4s">
+    <path d="M1390,900 L1390,350 Q1384,300 1368,268 Q1356,245 1342,222 Q1362,230 1380,250 Q1372,205 1358,180 Q1378,192 1392,215 Q1386,168 1370,140 Q1392,156 1405,180 Q1400,130 1386,102 Q1410,120 1418,148 Q1420,98 1406,70 Q1432,92 1434,128 Q1440,78 1428,50 Q1458,74 1454,112 L1454,900 Z" fill="#071a0f" opacity=".6"/>
+    <path class="vine-path" d="M1395,420 Q1352,400 1365,445 Q1320,422 1335,470 Q1288,448 1305,498" stroke="#134d28" stroke-width="2.2" style="animation-delay:.6s"/>
+    <ellipse class="leaf" cx="1365" cy="445" rx="14" ry="8" fill="#0d3018" transform="rotate(24,1365,445)" style="animation-delay:2.2s"/>
+    <ellipse class="leaf" cx="1335" cy="470" rx="16" ry="9" fill="#134d28" transform="rotate(-18,1335,470)" style="animation-delay:2.7s"/>
+    <ellipse class="leaf" cx="1305" cy="498" rx="13" ry="7" fill="#1a6b35" transform="rotate(14,1305,498)" style="animation-delay:3.1s"/>
+  </g>
+
+  <!-- TOP LEFT CORNER CREEPERS -->
+  <g>
+    <path class="vine-path" d="M0,0 Q55,42 32,85 Q68,62 85,108 Q52,128 95,155 Q68,178 115,198 Q85,222 135,238" stroke="#0d3018" stroke-width="3" style="animation-delay:.2s"/>
+    <path class="vine-path" d="M0,25 Q42,58 22,100 Q58,78 72,122" stroke="#134d28" stroke-width="2" style="animation-delay:.7s"/>
+    <ellipse class="leaf" cx="32" cy="85" rx="18" ry="10" fill="#07150a" transform="rotate(-28,32,85)" style="animation-delay:1.5s"/>
+    <ellipse class="leaf" cx="85" cy="108" rx="20" ry="11" fill="#0d3018" transform="rotate(18,85,108)" style="animation-delay:2s"/>
+    <ellipse class="leaf" cx="95" cy="155" rx="22" ry="12" fill="#134d28" transform="rotate(-14,95,155)" style="animation-delay:2.4s"/>
+    <ellipse class="leaf" cx="135" cy="238" rx="18" ry="10" fill="#0d3018" transform="rotate(20,135,238)" style="animation-delay:2.8s"/>
+  </g>
+
+  <!-- TOP RIGHT CORNER CREEPERS -->
+  <g>
+    <path class="vine-path" d="M1440,0 Q1382,48 1408,90 Q1368,68 1348,115 Q1382,135 1340,162 Q1365,182 1318,205 Q1345,225 1295,248" stroke="#0d3018" stroke-width="3" style="animation-delay:.5s"/>
+    <path class="vine-path" d="M1440,30 Q1395,62 1415,105" stroke="#134d28" stroke-width="2" style="animation-delay:1s"/>
+    <ellipse class="leaf" cx="1408" cy="90" rx="18" ry="10" fill="#07150a" transform="rotate(22,1408,90)" style="animation-delay:1.8s"/>
+    <ellipse class="leaf" cx="1348" cy="115" rx="20" ry="11" fill="#0d3018" transform="rotate(-20,1348,115)" style="animation-delay:2.2s"/>
+    <ellipse class="leaf" cx="1340" cy="162" rx="22" ry="12" fill="#134d28" transform="rotate(12,1340,162)" style="animation-delay:2.6s"/>
+    <ellipse class="leaf" cx="1295" cy="248" rx="18" ry="10" fill="#0d3018" transform="rotate(-16,1295,248)" style="animation-delay:3s"/>
+  </g>
+
+  <!-- BOTTOM GROUND CREEPERS LEFT -->
+  <g opacity=".75">
+    <path class="vine-path" d="M0,900 Q88,858 65,815 Q128,838 105,790 Q168,812 145,762 Q210,778 188,728 Q258,748 232,695" stroke="#1a6b35" stroke-width="2.5" style="animation-delay:.1s"/>
+    <ellipse class="leaf" cx="65" cy="815" rx="24" ry="13" fill="#0d3018" transform="rotate(-22,65,815)" style="animation-delay:1.8s"/>
+    <ellipse class="leaf" cx="105" cy="790" rx="26" ry="14" fill="#134d28" transform="rotate(15,105,790)" style="animation-delay:2.2s"/>
+    <ellipse class="leaf" cx="145" cy="762" rx="22" ry="12" fill="#1a6b35" transform="rotate(-10,145,762)" style="animation-delay:2.6s"/>
+    <ellipse class="leaf" cx="188" cy="728" rx="20" ry="11" fill="#0d3018" transform="rotate(18,188,728)" style="animation-delay:3s"/>
+  </g>
+
+  <!-- BOTTOM GROUND CREEPERS RIGHT -->
+  <g opacity=".7">
+    <path class="vine-path" d="M1440,900 Q1352,856 1375,812 Q1310,836 1335,788 Q1268,810 1295,760 Q1228,778 1258,725" stroke="#1a6b35" stroke-width="2.5" style="animation-delay:.3s"/>
+    <ellipse class="leaf" cx="1375" cy="812" rx="24" ry="13" fill="#0d3018" transform="rotate(20,1375,812)" style="animation-delay:2s"/>
+    <ellipse class="leaf" cx="1335" cy="788" rx="25" ry="14" fill="#134d28" transform="rotate(-18,1335,788)" style="animation-delay:2.4s"/>
+    <ellipse class="leaf" cx="1295" cy="760" rx="22" ry="12" fill="#1a6b35" transform="rotate(12,1295,760)" style="animation-delay:2.8s"/>
+  </g>
+
+  <!-- HANGING VINES FROM TOP -->
+  <path class="vine-path" d="M220,0 Q215,65 228,130 Q220,195 235,260 Q226,325 240,390" stroke="#0d3018" stroke-width="1.5" style="animation-delay:1s"/>
+  <path class="vine-path" d="M380,0 Q375,55 390,112 Q382,172 398,230" stroke="#07150a" stroke-width="1.5" style="animation-delay:1.5s"/>
+  <path class="vine-path" d="M1060,0 Q1055,60 1070,118 Q1062,178 1078,238 Q1068,298 1085,358" stroke="#0d3018" stroke-width="1.5" style="animation-delay:.8s"/>
+  <path class="vine-path" d="M1220,0 Q1215,50 1232,102 Q1224,155 1242,210" stroke="#07150a" stroke-width="1.5" style="animation-delay:1.2s"/>
+  <ellipse class="leaf" cx="228" cy="130" rx="10" ry="5" fill="#0d3018" transform="rotate(-28,228,130)" style="animation-delay:2.8s"/>
+  <ellipse class="leaf" cx="235" cy="260" rx="12" ry="6" fill="#134d28" transform="rotate(18,235,260)" style="animation-delay:3.2s"/>
+  <ellipse class="leaf" cx="390" cy="112" rx="10" ry="5" fill="#0d3018" transform="rotate(-20,390,112)" style="animation-delay:3.4s"/>
+  <ellipse class="leaf" cx="1070" cy="118" rx="11" ry="6" fill="#0d3018" transform="rotate(24,1070,118)" style="animation-delay:2.9s"/>
+  <ellipse class="leaf" cx="1078" cy="238" rx="12" ry="6" fill="#134d28" transform="rotate(-16,1078,238)" style="animation-delay:3.3s"/>
+  <ellipse class="leaf" cx="1232" cy="102" rx="10" ry="5" fill="#07150a" transform="rotate(16,1232,102)" style="animation-delay:3.6s"/>
+</svg>
+
+<!-- FIREFLIES -->
+<div class="ff" style="left:8%;top:58%;animation-delay:0s;animation-duration:6s;background:#4dcc78"></div>
+<div class="ff" style="left:14%;top:38%;animation-delay:1.5s;animation-duration:8s;background:#2d9e52"></div>
+<div class="ff" style="left:6%;top:72%;animation-delay:3s;animation-duration:7s;background:#4dcc78"></div>
+<div class="ff" style="right:9%;top:52%;animation-delay:.8s;animation-duration:9s;background:#4dcc78"></div>
+<div class="ff" style="right:17%;top:33%;animation-delay:2.2s;animation-duration:6.5s;background:#2d9e52"></div>
+<div class="ff" style="right:5%;top:68%;animation-delay:4s;animation-duration:8s;background:#4dcc78"></div>
+<div class="ff" style="left:48%;top:82%;animation-delay:1s;animation-duration:7.5s;background:#2d9e52"></div>
+<div class="ff" style="left:32%;top:18%;animation-delay:2.5s;animation-duration:6s;background:#4dcc78"></div>
+<div class="ff" style="left:68%;top:12%;animation-delay:3.5s;animation-duration:9s;background:#2d9e52"></div>
+<div class="ff" style="left:22%;top:88%;animation-delay:.5s;animation-duration:7s;background:#4dcc78"></div>
+<div class="ff" style="right:28%;top:75%;animation-delay:1.8s;animation-duration:8.5s;background:#2d9e52"></div>
+<div class="ff" style="left:58%;top:45%;animation-delay:4.5s;animation-duration:7s;background:#4dcc78"></div>
+</div>
+
+<!-- MOBILE MENU -->
+<div class="mob" id="mob">
+  <button class="mcl" id="mcl">✕</button>
+  <a href="#about" onclick="cm()">About</a>
+  <a href="#services" onclick="cm()">Services</a>
+  <a href="#gallery" onclick="cm()">Gallery</a>
+  <a href="#team" onclick="cm()">Team</a>
+  <a href="#contact" onclick="cm()">Contact</a>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a class="logo" href="#hero">
+    <span class="ln">ABITEJ ENTERPRISES</span>
+    <span class="ls">Premium Landscaping · Est. 2005</span>
+  </a>
+  <ul class="nl">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#contact" class="nc">Get a Quote</a></li>
+  </ul>
+  <button class="hbg" id="hbg"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hbg2"></div><div class="hfog"></div><div class="hmoon"></div>
+  <div class="hcon">
+    <div class="hbdg"><span class="bdot"></span>Trusted Since 2005 &nbsp;·&nbsp; Telangana &amp; Andhra Pradesh</div>
+    <h1 class="hh1">Where Nature<br><em>Meets</em><span class="l2">Craftsmanship</span></h1>
+    <p class="hdesc">ABITEJ ENTERPRISES — founded by KML Reddy — has been transforming outdoor spaces across TG &amp; AP for 19 years. Lawn care, garden design, tree services, irrigation &amp; premium plant supply.</p>
+    <div class="hbtns">
+      <a href="#contact" class="bgold">🌿 &nbsp;Get a Free Quote</a>
+      <a href="#services" class="boutl">Explore Services →</a>
+    </div>
+  </div>
+  <div class="hsts">
+    <div class="hs"><span class="hsn">19+</span><span class="hsl">Years Active</span></div>
+    <div class="hs"><span class="hsn">500+</span><span class="hsl">Projects Done</span></div>
+    <div class="hs"><span class="hsn">TG&amp;AP</span><span class="hsl">Service Area</span></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="mq"><div class="mqt">
+  <span class="mqi"><span class="d"></span>Lawn Mowing &amp; Maintenance</span>
+  <span class="mqi"><span class="d"></span>Garden Design &amp; Planting</span>
+  <span class="mqi"><span class="d"></span>Tree Trimming &amp; Removal</span>
+  <span class="mqi"><span class="d"></span>Irrigation &amp; Sprinkler Systems</span>
+  <span class="mqi"><span class="d"></span>Plant &amp; Tree Supply</span>
+  <span class="mqi"><span class="d"></span>Landscape Development</span>
+  <span class="mqi"><span class="d"></span>KML Reddy · Est. 2005</span>
+  <span class="mqi"><span class="d"></span>Serving TG &amp; AP</span>
+  <span class="mqi"><span class="d"></span>Lawn Mowing &amp; Maintenance</span>
+  <span class="mqi"><span class="d"></span>Garden Design &amp; Planting</span>
+  <span class="mqi"><span class="d"></span>Tree Trimming &amp; Removal</span>
+  <span class="mqi"><span class="d"></span>Irrigation &amp; Sprinkler Systems</span>
+  <span class="mqi"><span class="d"></span>Plant &amp; Tree Supply</span>
+  <span class="mqi"><span class="d"></span>Landscape Development</span>
+  <span class="mqi"><span class="d"></span>KML Reddy · Est. 2005</span>
+  <span class="mqi"><span class="d"></span>Serving TG &amp; AP</span>
+</div></div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="abg">
+    <div class="abt rv">
+      <div class="stag">About Us</div>
+      <h2>Crafting Green Legacies Since 2005</h2>
+      <p>ABITEJ ENTERPRISES was founded by <strong style="color:#fff">KML Reddy</strong> on a single belief — that every outdoor space holds the potential to become something extraordinary. For nearly two decades, we have been turning that belief into living, breathing reality across Telangana and Andhra Pradesh.</p>
+      <p>With extensive experience and many iconic projects developed across AP &amp; TG, our reputation is built on quality craftsmanship and a promise that endures. We are still going strong — and still committed to the same standard that defined us from day one.</p>
+      <p>From residential gardens to large-scale commercial landscapes, we bring dedication, precision, and passion to every job we undertake.</p>
+      <div class="apls">
+        <div class="apl"><span class="apl-i">🌿</span><h4>Eco-Conscious</h4><p>Sustainable methods that protect your local ecosystem.</p></div>
+        <div class="apl"><span class="apl-i">🏆</span><h4>Iconic Projects</h4><p>Landmark developments across AP &amp; Telangana.</p></div>
+        <div class="apl"><span class="apl-i">⏰</span><h4>Always On Time</h4><p>Punctual, professional, project-driven.</p></div>
+        <div class="apl"><span class="apl-i">💼</span><h4>Quality Promise</h4><p>Well known for work craft — every single time.</p></div>
+      </div>
+    </div>
+    <div class="rv d2" style="position:relative;padding-bottom:2.5rem">
+      <div class="avm">
+        <div class="avyr">19</div>
+        <div class="avc">
+          <h3>Our Promise to You</h3>
+          <p>Every blade of grass, every planted tree, every irrigation line we install reflects our promise of quality. We don't just build landscapes — we build lasting relationships with nature and our clients across TG &amp; AP.</p>
+          <div class="avmts">
+            <div class="avmt"><span class="avmn">500+</span><span class="avml">Projects</span></div>
+            <div class="avmt"><span class="avmn">19</span><span class="avml">Years</span></div>
+            <div class="avmt"><span class="avmn">2</span><span class="avml">States</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="aac"><span class="aacn">98%</span><span class="aacl">Client Satisfaction</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="svch rv">
+    <div><div class="stag">What We Do</div><h2>Our Services</h2></div>
+    <p>Six comprehensive landscaping solutions to transform, maintain, and elevate any outdoor environment across TG &amp; AP.</p>
+  </div>
+  <div class="svcg">
+    <div class="svc rv d1"><span class="sn">01</span><div class="si">🌾</div><h3>Lawn Mowing &amp; Maintenance</h3><p>Regular, professional care that keeps your turf healthy, lush, and perfectly manicured through every season.</p><ul class="sfl"><li>Scheduled mowing programs</li><li>Edging &amp; trimming</li><li>Fertilisation &amp; weed control</li><li>Aeration &amp; overseeding</li></ul></div>
+    <div class="svc rv d2"><span class="sn">02</span><div class="si">🌺</div><h3>Garden Design &amp; Planting</h3><p>Bespoke garden designs from traditional Indian gardens to lush tropical retreats — crafted for your vision.</p><ul class="sfl"><li>Custom design consultation</li><li>Seasonal planting schemes</li><li>Flower beds &amp; borders</li><li>Hardscaping integration</li></ul></div>
+    <div class="svc rv d3"><span class="sn">03</span><div class="si">🌳</div><h3>Tree Trimming &amp; Removal</h3><p>Safe, skilled tree care that preserves healthy trees and professionally removes those that pose a risk.</p><ul class="sfl"><li>Crown shaping &amp; pruning</li><li>Deadwood removal</li><li>Emergency tree felling</li><li>Stump grinding</li></ul></div>
+    <div class="svc rv d1"><span class="sn">04</span><div class="si">💧</div><h3>Irrigation &amp; Sprinkler Systems</h3><p>Smart water management that keeps your landscape thriving while dramatically cutting water waste.</p><ul class="sfl"><li>Full system installation</li><li>Drip &amp; sprinkler layouts</li><li>Smart timer programming</li><li>Maintenance &amp; repairs</li></ul></div>
+    <div class="svc rv d2"><span class="sn">05</span><div class="si">🪴</div><h3>Plant &amp; Tree Supply</h3><p>Premium plants and trees from trusted nurseries, delivered to your project site across TG &amp; AP.</p><ul class="sfl"><li>Native &amp; exotic species</li><li>Bulk supply for large projects</li><li>Planting advice included</li><li>Seasonal availability</li></ul></div>
+    <div class="svc rv d3"><span class="sn">06</span><div class="si">🏗️</div><h3>Landscape Development</h3><p>End-to-end development — from raw ground to a fully developed, maintained green masterpiece.</p><ul class="sfl"><li>Site assessment &amp; planning</li><li>Soil preparation &amp; grading</li><li>Full installation &amp; build</li><li>Ongoing maintenance contracts</li></ul></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="glh rv">
+    <div class="stag">Our Work</div>
+    <h2>Project Gallery</h2>
+    <p>A glimpse into landscapes shaped across Telangana &amp; Andhra Pradesh — each one a story of vision, craft, and green ambition.</p>
+  </div>
+  <div class="glg rv">
+    <div class="gli"><div class="gph"><span class="gpi">🌿</span><span class="gpl">Luxury Garden Design</span></div><div class="glov"><span>Garden Transformation →</span></div></div>
+    <div class="gli"><div class="gph"><span class="gpi">🌳</span><span class="gpl">Tree Installation</span></div><div class="glov"><span>Mature Trees →</span></div></div>
+    <div class="gli"><div class="gph"><span class="gpi">💧</span><span class="gpl">Irrigation System</span></div><div class="glov"><span>Smart Irrigation →</span></div></div>
+    <div class="gli"><div class="gph" style="flex-direction:row;gap:1.2rem"><span class="gpi">🌾</span><span class="gpl">Manicured Lawns</span></div><div class="glov"><span>Lawn Excellence →</span></div></div>
+    <div class="gli"><div class="gph"><span class="gpi">🌺</span><span class="gpl">Floral Planting</span></div><div class="glov"><span>Garden Beds →</span></div></div>
+    <div class="gli"><div class="gph"><span class="gpi">🏡</span><span class="gpl">Full Development</span></div><div class="glov"><span>Estate Project →</span></div></div>
+  </div>
+  <p class="glnt">📸 Share your real project photos and we'll add them here to showcase your best work</p>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+  <div class="tmh rv">
+    <div class="stag">The People</div>
+    <h2>Meet Our Team</h2>
+    <p>Led by our founder KML Reddy — dedicated professionals with nearly two decades of experience in horticulture, design, and landscape engineering across TG &amp; AP.</p>
+  </div>
+  <div class="tmg">
+    <div class="tmc founder rv d1">
+      <div class="tmp"><span class="fbdg">✦ Founder</span>👨‍💼</div>
+      <div class="tmi">
+        <h3>KML Reddy</h3>
+        <span class="trl">Founder &amp; Director · Est. 2005</span>
+        <p>With 19+ years at the helm and an extensive portfolio of iconic projects across AP &amp; Telangana, KML Reddy has built ABITEJ ENTERPRISES on an unshakeable promise of quality craftsmanship.</p>
+        <div class="fq">"Quality is not just what we deliver — it is who we are. Every project is a promise kept."</div>
+      </div>
+    </div>
+    <div class="tmc rv d2">
+      <div class="tmp">👨‍🌾</div>
+      <div class="tmi">
+        <h3>Head Horticulturist</h3>
+        <span class="trl">Plant &amp; Garden Expert</span>
+        <p>Our lead plant specialist oversees all garden design and planting, ensuring every species is perfectly suited to the TG &amp; AP climate and terrain.</p>
+      </div>
+    </div>
+    <div class="tmc rv d3">
+      <div class="tmp">🔧</div>
+      <div class="tmi">
+        <h3>Irrigation Engineer</h3>
+        <span class="trl">Systems &amp; Water Management</span>
+        <p>A certified expert who designs and installs smart water systems that maximise efficiency without compromising the beauty of your landscape.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS + WHY -->
+<section id="process">
+  <div class="prg">
+    <div class="prl">
+      <div class="stag rv">How We Work</div>
+      <h2 class="rv">Our Simple 4-Step Process</h2>
+      <p class="rv">From first call to final reveal — we make landscaping effortless for you across TG &amp; AP.</p>
+      <div class="prs rv">
+        <div class="prs-i"><span class="psn">01</span><div class="psc"><h4>Free Consultation</h4><p>We visit your site, understand your vision, and assess the space at zero cost.</p></div></div>
+        <div class="prs-i"><span class="psn">02</span><div class="psc"><h4>Custom Proposal</h4><p>Detailed plan and transparent quote tailored to your exact needs and budget.</p></div></div>
+        <div class="prs-i"><span class="psn">03</span><div class="psc"><h4>Expert Execution</h4><p>Our skilled team works with precision, care, and minimal disruption.</p></div></div>
+        <div class="prs-i"><span class="psn">04</span><div class="psc"><h4>Ongoing Care</h4><p>Maintenance contracts to keep your landscape picture-perfect year-round.</p></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="stag rv">Why Choose Us</div>
+      <h2 class="rv">The ABITEJ Advantage</h2>
+      <div class="wyc rv d1">
+        <div class="wyi"><span class="wyi-i">🎯</span><h4>19 Years Experience</h4><p>Nearly two decades of proven expertise across TG &amp; AP.</p></div>
+        <div class="wyi"><span class="wyi-i">🌟</span><h4>Iconic Projects</h4><p>Landmark landscapes across both states.</p></div>
+        <div class="wyi"><span class="wyi-i">🤝</span><h4>Quality Promise</h4><p>Well known for work craft — every single project.</p></div>
+        <div class="wyi"><span class="wyi-i">🌱</span><h4>Sustainable Methods</h4><p>Eco-friendly practices good for your garden and the environment.</p></div>
+        <div class="wyi"><span class="wyi-i">📋</span><h4>Full Documentation</h4><p>Complete plan, timeline, and aftercare guide every time.</p></div>
+        <div class="wyi"><span class="wyi-i">🛡️</span><h4>Trusted &amp; Reliable</h4><p>19 years of trust built across hundreds of satisfied clients.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testi">
+  <div class="tsh rv">
+    <div class="stag">Client Words</div>
+    <h2>What Our Clients Say</h2>
+  </div>
+  <div class="tsg">
+    <div class="tsc rv d1"><span class="tstr">★★★★★</span><span class="tqt">"</span><p>ABITEJ completely transformed our property. KML Reddy personally ensured every detail was perfect. The craftsmanship is outstanding — our garden is now the pride of our community.</p><div class="tau"><div class="tav">😊</div><div><span class="tnm">Ramesh K.</span><span class="tlc">Hyderabad, Telangana</span></div></div></div>
+    <div class="tsc rv d2"><span class="tstr">★★★★★</span><span class="tqt">"</span><p>We hired ABITEJ for full landscape development on our commercial campus in Vijayawada. They delivered ahead of schedule and the quality was absolutely top class.</p><div class="tau"><div class="tav">👩‍💼</div><div><span class="tnm">Priya S.</span><span class="tlc">Vijayawada, AP</span></div></div></div>
+    <div class="tsc rv d3"><span class="tstr">★★★★★</span><span class="tqt">"</span><p>The irrigation system ABITEJ installed at our farmhouse has been a game-changer. Water bills dropped and the greenery has never looked better. Truly passionate about their craft.</p><div class="tau"><div class="tav">🧑‍🌾</div><div><span class="tnm">Arjun M.</span><span class="tlc">Warangal, Telangana</span></div></div></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="cog">
+    <div class="col rv">
+      <div class="stag">Get In Touch</div>
+      <h2>Request Your Free Quote</h2>
+      <p>Ready to transform your outdoor space across Telangana or Andhra Pradesh? Call, WhatsApp or email us today — KML Reddy and the team respond within 24 hours. No obligation, just expert advice.</p>
+      <div class="cods">
+        <div class="codi"><div class="coic">📞</div><div><span class="colb">Phone / WhatsApp</span><span class="colv"><a href="tel:+919849821628">+91 98498 21628</a></span></div></div>
+        <div class="codi"><div class="coic">📧</div><div><span class="colb">Email</span><span class="colv"><a href="mailto:Abitejenterprises@Gmail.com">Abitejenterprises@Gmail.com</a></span></div></div>
+        <div class="codi"><div class="coic">📍</div><div><span class="colb">Service Area</span><span class="colv">Telangana (TG) &amp; Andhra Pradesh (AP)</span></div></div>
+        <div class="codi"><div class="coic">🕐</div><div><span class="colb">Working Hours</span><span class="colv">Monday – Saturday, 9:00 AM – 7:00 PM</span></div></div>
+      </div>
+    </div>
+    <div class="cof rv d2">
+      <h3>Tell Us About Your Project</h3>
+      <div class="fr">
+        <div class="fg"><label>Your Name</label><input type="text" placeholder="Full name"/></div>
+        <div class="fg"><label>Phone / WhatsApp</label><input type="tel" placeholder="+91 XXXXX XXXXX"/></div>
+      </div>
+      <div class="fg"><label>Email Address</label><input type="email" placeholder="your@email.com"/></div>
+      <div class="fg"><label>Service Required</label>
+        <select><option value="">Select a service...</option><option>Lawn Mowing &amp; Maintenance</option><option>Garden Design &amp; Planting</option><option>Tree Trimming &amp; Removal</option><option>Irrigation &amp; Sprinkler Systems</option><option>Plant &amp; Tree Supply</option><option>Landscape Development</option><option>Multiple / Not Sure</option></select>
+      </div>
+      <div class="fg"><label>Your Location</label><input type="text" placeholder="e.g. Hyderabad, Warangal, Vijayawada..."/></div>
+      <div class="fg"><label>Tell Us More</label><textarea placeholder="Describe your project, property size, timeline, or any special requirements..."></textarea></div>
+      <button class="fsb" onclick="hs(this)">🌿 &nbsp;Send My Request</button>
+      <p class="fn">We respond within 24 hours · No spam, ever</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft">
+    <div class="fb">
+      <span class="ln">ABITEJ ENTERPRISES</span>
+      <span class="ls">Premium Landscaping · Est. 2005</span>
+      <p>Founded by KML Reddy. Crafting extraordinary outdoor spaces across Telangana &amp; Andhra Pradesh for nearly two decades. Nature is our canvas — quality is our promise.</p>
+      <div class="sl">
+        <a href="https://wa.me/919849821628" class="slk" target="_blank">💬</a>
+        <a href="mailto:Abitejenterprises@Gmail.com" class="slk">✉</a>
+        <a href="tel:+919849821628" class="slk">📞</a>
+        <a href="#" class="slk">f</a>
+      </div>
+    </div>
+    <div class="fc"><h4>Services</h4><ul>
+      <li><a href="#services">Lawn Maintenance</a></li>
+      <li><a href="#services">Garden Design</a></li>
+      <li><a href="#services">Tree Services</a></li>
+      <li><a href="#services">Irrigation Systems</a></li>
+      <li><a href="#services">Plant Supply</a></li>
+      <li><a href="#services">Landscape Development</a></li>
+    </ul></div>
+    <div class="fc"><h4>Company</h4><ul>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#team">KML Reddy</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#testi">Testimonials</a></li>
+      <li><a href="#process">Our Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></div>
+    <div class="fc"><h4>Contact</h4><ul>
+      <li><a href="tel:+919849821628">📞 +91 98498 21628</a></li>
+      <li><a href="mailto:Abitejenterprises@Gmail.com">📧 Abitejenterprises@Gmail.com</a></li>
+      <li><a href="#contact">📍 Telangana &amp; AP</a></li>
+      <li><a href="#contact">🕐 Mon–Sat 9AM–7PM</a></li>
+    </ul></div>
+  </div>
+  <div class="fb2">
+    <p>© 2025 <span>ABITEJ ENTERPRISES</span>. All rights reserved. Founded by KML Reddy · Est. 2005.</p>
+    <p class="ftagline">"Where Nature Meets Craftsmanship"</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/919849821628?text=Hi%20ABITEJ%20ENTERPRISES%2C%20I%20would%20like%20a%20free%20landscaping%20quote." class="waf" target="_blank">💬</a>
+<button id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>{
+  nav.classList.toggle('on',scrollY>60);
+  document.getElementById('btt').classList.toggle('on',scrollY>400);
+});
+document.getElementById('hbg').onclick=()=>document.getElementById('mob').classList.add('open');
+document.getElementById('mcl').onclick=cm;
+function cm(){document.getElementById('mob').classList.remove('open')}
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('vis')}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>obs.observe(el));
+function hs(b){b.textContent='✓  Request Sent!';b.style.cssText='background:linear-gradient(135deg,#2d9e52,#1a6b35);color:#fff';setTimeout(()=>{b.textContent='🌿  Send My Request';b.style.cssText=''},3000)}
+window.addEventListener('scroll',()=>{
+  let c='';document.querySelectorAll('section[id]').forEach(s=>{if(scrollY>=s.offsetTop-200)c=s.id});
+  document.querySelectorAll('.nl a').forEach(a=>{a.style.color='';if(a.getAttribute('href')==='#'+c)a.style.color='var(--xlgrn)'});
+});
+</script>
+</body>
+</html>
